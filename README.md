@@ -37,6 +37,20 @@ The answer is no. None of 13 council setups beat the plain average: not a chair 
 
 ### Featured projects
 
+#### [alert-triage](https://github.com/sweksha-cloud/alert-triage)
+Works out which vulnerable-dependency alerts really affect your code and shows the lines that prove it. One agent reads the advisory, one follows the code, and a third tries to prove any "not affected" verdict wrong.
+
+**Links:** [Code](https://github.com/sweksha-cloud/alert-triage) · [Results](https://github.com/sweksha-cloud/alert-triage#how-well-it-does) · [Failure drills](https://github.com/sweksha-cloud/alert-triage#breaking-it-on-purpose)
+
+**Stack:** Python, Claude, MCP, Postgres, Docker, Kubernetes, Terraform, Prometheus + Grafana, GitHub Actions
+
+#### [Job Applier](https://github.com/sweksha-cloud/job-applier)
+Finds internships and fills out the real application forms. Written answers come from my own notes, and every claim needs a quote that code can find. Still in practice mode, so it hasn't sent a real application yet.
+
+**Links:** [Code](https://github.com/sweksha-cloud/job-applier) · [Results](https://github.com/sweksha-cloud/job-applier#how-well-it-does)
+
+**Stack:** Python, Claude, Playwright, SQLite full-text search, GitHub Actions
+
 #### [ToDue Relay](https://github.com/sweksha-cloud/todue-relay)
 Finds deadlines and action items (like RSVPs) in Gmail with Gemini and syncs the confident ones to Google Calendar.
 
