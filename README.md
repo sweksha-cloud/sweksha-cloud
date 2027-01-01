@@ -45,7 +45,7 @@ Works out which vulnerable-dependency alerts really affect your code and shows t
 **Stack:** Python, Claude, MCP, Postgres, Docker, Kubernetes, Terraform, Prometheus + Grafana, GitHub Actions
 
 #### [Job Applier](https://github.com/sweksha-cloud/job-applier)
-Finds internships and fills out the real application forms. Written answers come from my own notes, and every claim needs a quote that code can find. Still in practice mode, so it hasn't sent a real application yet.
+Finds internships and fills out the real application forms. Written answers come from my own notes, and every claim needs a quote that code can find. Good matches go out on their own, and anything it isn't sure about waits for me.
 
 **Links:** [Code](https://github.com/sweksha-cloud/job-applier) · [Results](https://github.com/sweksha-cloud/job-applier#how-well-it-does)
 
