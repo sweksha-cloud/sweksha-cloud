@@ -20,6 +20,21 @@ Computer Science student at SJSU. I work across **AI/ML and software engineering
 
 ---
 
+### Research
+
+#### [LLM Council Forecasting](https://sweksha-cloud.github.io/llm-council-forecasting/)
+*Advised by Prof. Bill Andreopoulos, San José State University*
+
+Can a group of LLMs that debate and then let a chair decide predict real-world events better than simply averaging their guesses? I tested this with five small open models on 1,039 resolved Polymarket and Kalshi questions, with every comparison pre-registered before the forecasts existed.
+
+The answer is no. None of 13 council setups beat the plain average: not a chair that reads the arguments, not a round of debate, not a 70B chair. Nine did measurably worse. Debate made the models agree more without making them more accurate, and all of them trail the market by a wide margin. I'm now writing it up as a paper and working toward publishing it.
+
+**Links:** [Project site](https://sweksha-cloud.github.io/llm-council-forecasting/) · [Dashboard](https://sweksha-cloud.github.io/llm-council-forecasting/dashboard/) · [Report](https://sweksha-cloud.github.io/llm-council-forecasting/report.pdf)
+
+**Stack:** Python, Ollama, pandas, NumPy, bootstrap statistics, GitHub Actions + Pages
+
+---
+
 ### Featured projects
 
 #### [ToDue Relay](https://github.com/sweksha-cloud/todue-relay)
@@ -53,7 +68,6 @@ Menu-bar app that notices what you're working on and matches you, live, with som
 
 | Project | What it does | Stack |
 |---|---|---|
-| [LLM Council Forecasting](https://sweksha-cloud.github.io/llm-council-forecasting/) (research, advised by Prof. Bill Andreopoulos) | Pre-registered test of whether a council of five small open LLMs, deliberating under a chair, forecasts Polymarket and Kalshi questions better than the plain average of its members. On 1,039 resolved questions, none of 13 council setups beat the average (debate and a 70B chair included), and all trail the market. [Project site](https://sweksha-cloud.github.io/llm-council-forecasting/) · [Dashboard](https://sweksha-cloud.github.io/llm-council-forecasting/dashboard/) · [Report](https://sweksha-cloud.github.io/llm-council-forecasting/report.pdf) | Python, Ollama, pandas, NumPy, bootstrap statistics, GitHub Actions + Pages |
 | [FairLens](https://github.com/sweksha-cloud/Fairlens-a) | **Made for the Responsible Computing Club at SJSU.** Checks a dataset for bias before any model is trained: flags rare groups and outcome gaps between groups (χ² test plus effect size), and explains each finding in plain English. [Try it](https://fairlens-a.vercel.app) · [▶ Demo](https://github.com/sweksha-cloud/Fairlens-a#demo)<br><a href="https://github.com/sweksha-cloud/Fairlens-a#demo"><img src="https://github.com/sweksha-cloud/Fairlens-a/raw/main/docs/fairlens-demo.webp" alt="FairLens demo: checking the Adult census data for bias" width="440"></a> | FastAPI, pandas, SciPy, React + Vite, Vercel |
 | [Financial Transaction Fraud Detection](https://github.com/AI4ALLteam16a/financial-transaction-fraud-detection) (AI4ALL) | Compared Logistic Regression, SVM, and Random Forest on 13M+ highly imbalanced transactions. Random Forest won with 0.919 ROC-AUC | Python, scikit-learn, imbalanced-learn, pandas, Streamlit |
 | [Image Denoising with Autoencoders](https://github.com/AdityaHegde712/Denoising-Autoencoders) | Deep-learning autoencoders that remove Gaussian and non-Gaussian image noise. Presented to an AI/ML faculty panel and won 🏆 **2nd best project** | Python, PyTorch, torchvision |
